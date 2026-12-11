@@ -1,0 +1,18 @@
+:root {
+  --background-l: #ffffff;
+  --background-d: #272727;
+
+  --secondary-color-l: #272727;
+  --secondary-color-d: #000000;
+
+  --deafult-text-l: #111111;
+  --deafult-text-d: #ffffff;
+
+  --selected-icon-l: #353535;
+  --selected-icon-d: #141414;
+
+  --current-l: #444444;
+  --current-d: #3b3b3b;
+
+  --secondary-text: #b3b3b3;
+}
