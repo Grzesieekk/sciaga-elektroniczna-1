@@ -1,0 +1,33 @@
+@import "../config/colors.css";
+@import "../config/typography.css";
+#sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+#sidebar > nav{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: var(--sidebar-width);
+  height: 100%;
+  margin-left: 10px;
+}
+
+#sidebar > nav > ul > li:hover{
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+
+.sidebar-item {
+  width: 80%;
+  font-size: 16px;
+}
+
+#sidebar > nav:first-child{
+  margin-top: 30px;
+}
+
+#sidebar > nav:last-child{
+  margin-bottom: 30px;
+}

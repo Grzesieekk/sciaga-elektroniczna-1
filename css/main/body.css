@@ -1,0 +1,53 @@
+@import "../config/colors.css";
+@import "../config/typography.css";
+
+body {
+    display: flex;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    gap: 50px;
+}
+
+button {
+  border: 0;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 30px;
+}
+
+button:hover {
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+a:hover {
+  transform: scale(1.02);
+  transition: 0.2s;
+}
+
+
+/* LIGHT */
+.light {
+    background-color: var(--background-l);
+    color: var(--deafult-text-l);
+
+}
+.light-secondary {
+  background-color: var(--secondary-color-l);
+  color: var(--deafult-text-d);
+}
+
+/* DARK */
+.dark {
+    background-color: var(--background-d);
+    color: var(--deafult-text-d);
+}
+
+.dark-secondary {
+  background-color: var(--secondary-color-d);
+  color: var(--deafult-text-l);
+}
+
+.medium-icon{
+  width: 30px;
+  height: 30px;
+}
