@@ -1,33 +1,56 @@
 @import "../config/colors.css";
 @import "../config/typography.css";
+
 #sidebar {
-  position: sticky;
-  top: 0;
-  height: 100vh;
-}
-#sidebar > nav{
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  position: sticky;
   width: var(--sidebar-width);
-  height: 100%;
-  margin-left: 10px;
+  height: 95vh;
+  background-color: var(--secondary-color-l);
+  margin-block: 2.5vh;
+  margin-inline: 20px;
+  border-radius: var(--sidebar-radius);
+  top: 0;
+  align-items: center;
+  justify-content: space-between;
 }
 
-#sidebar > nav > ul > li:hover{
-  transform: scale(1.02);
+#sidebar:first-child {
+  padding-top: 30px;
+}
+
+#theme-toggle {
+  margin-bottom: 30px;
+}
+
+#sidebar > ul > li:hover {
+  transform: scale(1.05);
   transition: 0.2s;
+  background-color: var(--selected-icon-l);
+  cursor: pointer;
 }
 
 .sidebar-item {
-  width: 80%;
-  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
 }
 
-#sidebar > nav:first-child{
-  margin-top: 30px;
+#selected-sidebar {
+  background-color: var(--current-l);
 }
 
-#sidebar > nav:last-child{
-  margin-bottom: 30px;
+#darkmode-toggle:hover {
+  background-color: var(--selected-icon-l);
+}
+
+#sidebar > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  margin-bottom: 20vh;
 }

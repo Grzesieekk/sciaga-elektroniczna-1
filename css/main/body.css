@@ -2,9 +2,9 @@
 @import "../config/typography.css";
 
 body {
-    display: flex;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    gap: 50px;
+  display: flex;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  gap: 50px;
 }
 
 button {
@@ -24,22 +24,20 @@ a:hover {
   transition: 0.2s;
 }
 
-
 /* LIGHT */
 .light {
-    background-color: var(--background-l);
-    color: var(--deafult-text-l);
-
+  background-color: var(--background-l);
+  color: var(--deafult-text-l);
 }
 .light-secondary {
   background-color: var(--secondary-color-l);
-  color: var(--deafult-text-d);
+  color: var(--deafult-text-l);
 }
 
 /* DARK */
 .dark {
-    background-color: var(--background-d);
-    color: var(--deafult-text-d);
+  background-color: var(--background-d);
+  color: var(--deafult-text-d);
 }
 
 .dark-secondary {
@@ -47,7 +45,7 @@ a:hover {
   color: var(--deafult-text-l);
 }
 
-.medium-icon{
+.medium-icon {
   width: 30px;
   height: 30px;
 }

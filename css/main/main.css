@@ -1,2 +1,53 @@
 @import "../config/colors.css";
 @import "../config/typography.css";
+
+main {
+  margin-top: 2.5vh;
+  display: flex;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--section-gap);
+  height: 35vh;
+  width: 40vw;
+}
+section > h1 {
+  margin-left: 20px;
+}
+
+#main-tab {
+  height: 90vh;
+  width: 60vw;
+}
+
+section > div {
+  display: flex;
+  height: 100%;
+  border-radius: var(--section-radius);
+}
+
+section > div > ul {
+  display: flex;
+  flex-direction: column;
+  list-style: square;
+  margin-left: 50px;
+  margin-top: 50px;
+  gap: 20px;
+}
+
+section > div > ul > li:hover {
+  transform: scale(1.05);
+  transition: 0.2s;
+}
+
+/* LIGHT */
+.light-section > div {
+  background-color: white;
+  border: 1px solid rgb(230, 230, 230);
+}
+.dark-section > div {
+  background-color: rgb(78, 78, 78);
+  border: 1px solid rgb(119, 119, 119);
+}
