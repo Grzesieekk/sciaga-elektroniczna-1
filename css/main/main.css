@@ -4,6 +4,8 @@
 main {
   margin-top: 2.5vh;
   display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
 }
 
 section {

@@ -24,19 +24,38 @@ a:hover {
   transition: 0.2s;
 }
 
+.medium-icon {
+  width: 30px;
+  height: 30px;
+}
+
 /* LIGHT */
 .light {
-  background-color: var(--background-l);
   color: var(--deafult-text-l);
 }
 .light-secondary {
-  background-color: var(--secondary-color-l);
   color: var(--deafult-text-l);
+  background-color: var(--secondary-color-l);
+}
+
+.light#home {
+  background-color: var(--background-l-h);
+}
+.light#biologia {
+  background-color: var(--background-l-b);
+}
+.light#chemia {
+  background-color: var(--background-l-c);
+}
+.light#fizyka {
+  background-color: var(--background-l-f);
+}
+.light#geografia {
+  background-color: var(--background-l-g);
 }
 
 /* DARK */
 .dark {
-  background-color: var(--background-d);
   color: var(--deafult-text-d);
 }
 
@@ -45,7 +64,18 @@ a:hover {
   color: var(--deafult-text-l);
 }
 
-.medium-icon {
-  width: 30px;
-  height: 30px;
+.dark#home {
+  background-color: var(--background-d-h);
+}
+.dark#biologia {
+  background-color: var(--background-d-b);
+}
+.dark#chemia {
+  background-color: var(--background-d-c);
+}
+.dark#fizyka {
+  background-color: var(--background-d-f);
+}
+.dark#geografia {
+  background-color: var(--background-d-g);
 }
