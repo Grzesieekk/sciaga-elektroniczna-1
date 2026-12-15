@@ -8,12 +8,13 @@
   width: var(--sidebar-width);
   height: 95vh;
   background-color: var(--secondary-color-l);
-  margin-block: 2.5vh;
+  margin-top: 2.5vh;
+  top: 2.5vh;
   margin-inline: 20px;
   border-radius: var(--sidebar-radius);
-  top: 0;
   align-items: center;
   justify-content: space-between;
+  flex-shrink: 0;
 }
 
 #sidebar:first-child {
@@ -24,7 +25,7 @@
   margin-bottom: 30px;
 }
 
-#sidebar > ul > li:hover {
+.sidebar-item:hover {
   transform: scale(1.05);
   transition: 0.2s;
   background-color: var(--selected-icon-l);
@@ -42,10 +43,6 @@
 
 #selected-sidebar {
   background-color: var(--current-l);
-}
-
-#darkmode-toggle:hover {
-  background-color: var(--selected-icon-l);
 }
 
 #sidebar > ul {

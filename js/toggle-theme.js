@@ -1,7 +1,6 @@
-const toggleButton = document.getElementById("theme-toggle");
-const section = document.querySelector("section");
+const themeIcon = document.getElementById("theme-icon");
 
-toggleButton.addEventListener("click", () => {
-  document.body.classList.toggle("dark");
-  section.classList.toggle("dark-section");
-});
+document.getElementById("theme-toggle").onclick = () => {
+  const isDark = document.body.classList.toggle("dark");
+  themeIcon.src = isDark ? "/assets/moon.svg" : "/assets/sun.svg";
+};

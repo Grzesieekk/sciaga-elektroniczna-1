@@ -15,19 +15,50 @@ section {
   height: 35vh;
   width: 40vw;
 }
-section > h1 {
-  margin-left: 20px;
-}
 
 #main-tab {
   height: 90vh;
   width: 60vw;
 }
 
+section > div > * {
+  display: flex;
+  flex-direction: column;
+  list-style: square;
+  margin-inline: 50px;
+  line-height: 30px;
+  margin-top: 50px;
+  gap: 20px;
+}
+section > div > ul {
+  list-style: square;
+}
+
+.short-list {
+  line-height: 10px;
+}
+
+.small-text {
+  font-size: 14px;
+}
+
+.medium-text {
+  font-size: 16px;
+}
+
+.big-text {
+  font-size: 20px;
+}
+
 section > div {
   display: flex;
   height: 100%;
   border-radius: var(--section-radius);
+}
+
+section > h2 {
+  display: flex;
+  justify-content: center;
 }
 
 section > div > ul {
@@ -39,17 +70,17 @@ section > div > ul {
   gap: 20px;
 }
 
-section > div > ul > li:hover {
+#main-tab > div > ul > li:hover {
   transform: scale(1.05);
   transition: 0.2s;
 }
 
 /* LIGHT */
-.light-section > div {
+.light > main > section > div {
   background-color: white;
   border: 1px solid rgb(230, 230, 230);
 }
-.dark-section > div {
+.dark > main > section > div {
   background-color: rgb(78, 78, 78);
   border: 1px solid rgb(119, 119, 119);
 }
